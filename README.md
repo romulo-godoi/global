@@ -8,7 +8,7 @@ Real day and night · live weather and extreme events · submarine internet cabl
 the headline of the day in every country · the top 10 stories of the world
 
 [![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-50%20%7C%2051-4A86CF?logo=gnome&logoColor=white)](https://extensions.gnome.org)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-GPL--2.0-blue)](LICENSE)
 [![Languages](https://img.shields.io/badge/languages-6-green)](#languages)
 
 <img src="screenshot.png" alt="Globo Vivo on the desktop: the globe with day and night, clouds, submarine cables and the top 10 world headlines" width="100%">

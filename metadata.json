@@ -1,0 +1,14 @@
+{
+  "uuid": "globo-vivo@romulogodoi",
+  "name": "Globo Vivo",
+  "description": "A live, interactive globe as your desktop wallpaper: real day and night, current weather and extreme events (cyclones, severe storms, heat and cold), the submarine internet cables and the companies that own them, a country search bar, favorite countries, the headline of the day in every country (chosen by consensus across dozens of sources, with translation), the top 10 stories of the world with their photos, and optional AI context for each story (Google Gemini, with your own key).\n\nAvailable in English, Português (Brasil), Español, Français, Deutsch and Русский. A short introduction asks for your language, country and time zone on first use.\n\nNetwork use: Google News, Bing News, GDELT and the RSS feeds of the selected newsrooms (headlines; a story's photo is looked up only when you open it: in the feed, on the article page or on Bing News), Open-Meteo (weather), the TeleGeography Submarine Cable Map (cable routes, once a month; a cable's owners when you click it), Google Translate and MyMemory (headline translation) and, only if you add a key, the Gemini API.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/romulo-godoi/global",
+  "settings-schema": "org.gnome.shell.extensions.globo-vivo",
+  "gettext-domain": "globo-vivo",
+  "version": 28,
+  "version-name": "4.6.3"
+}

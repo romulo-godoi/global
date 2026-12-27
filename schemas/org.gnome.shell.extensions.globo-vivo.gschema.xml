@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+ <schema id="org.gnome.shell.extensions.globo-vivo" path="/org/gnome/shell/extensions/globo-vivo/">
+  <key name="onboarding-done" type="b"><default>false</default><summary>The introduction (language, country and time zone) was completed</summary></key>
+  <key name="language" type="s"><choices><choice value='auto'/><choice value='pt'/><choice value='en'/><choice value='es'/><choice value='fr'/><choice value='de'/><choice value='ru'/></choices><default>'auto'</default><summary>Language of the interface, headlines, country names and AI context</summary><description>'auto' follows the system language (English when it is not supported), or one of: pt, en, es, fr, de, ru.</description></key>
+  <key name="home-country" type="s"><default>''</default><summary>Your country (ISO code)</summary><description>Empty: detected from the system time zone or language.</description></key>
+  <key name="home-timezone" type="s"><default>''</default><summary>Your time zone (IANA identifier)</summary><description>Empty: the system time zone (or the capital's, when the system zone is not in your country).</description></key>
+  <key name="units" type="s"><choices><choice value='auto'/><choice value='metric'/><choice value='imperial'/></choices><default>'auto'</default><summary>Units for weather (auto follows your country)</summary></key>
+  <key name="show-images" type="b"><default>true</default><summary>Show the photo of the story when the source provides one</summary><description>Downloaded only when a story is opened, reduced and kept in a small cache (about 4 MB).</description></key>
+  <key name="translate-headlines" type="b"><default>true</default><summary>Translate headlines from other languages</summary></key>
+  <key name="ai-translate" type="b"><default>true</default><summary>Translate headlines with AI when a Gemini key is set</summary><description>The automatic translation is shown first and then replaced by a more natural one written by Gemini. Each headline is sent only once.</description></key>
+  <key name="source-bing" type="b"><default>true</default><summary>Use Bing News as an extra source</summary></key>
+  <key name="source-gdelt" type="b"><default>true</default><summary>Use GDELT (press of the country itself) as an extra source</summary></key>
+  <key name="analysis-depth" type="s"><choices><choice value='quick'/><choice value='balanced'/><choice value='thorough'/></choices><default>'balanced'</default><summary>Depth of the headline analysis</summary><description>'quick': main sources only. 'balanced': the others when there is no consensus. 'thorough': every source, always.</description></key>
+  <key name="disabled-sources" type="as"><default>[]</default><summary>Disabled sources (catalog ids)</summary></key>
+  <key name="custom-sources" type="s"><default>'[]'</default><summary>Your sources (JSON: url, name, country or @mundo)</summary></key>
+  <key name="refresh-minutes" type="i"><range min="10" max="240"/><default>30</default><summary>How long cached headlines stay valid (minutes)</summary></key>
+  <key name="favorites" type="as"><default>[]</default><summary>Favorite countries (ISO codes)</summary></key>
+  <key name="prefetch-favorites" type="b"><default>true</default><summary>Fetch favorite headlines in the background</summary><description>Does not run on metered connections (mobile data).</description></key>
+  <key name="world-perspective" type="s"><choices><choice value='international'/><choice value='national'/></choices><default>'international'</default><summary>Perspective of the world headlines</summary><description>'international': consensus of several sources from different regions. 'national': the World section of Google News for your country.</description></key>
+  <key name="show-world-panel" type="b"><default>true</default><summary>Show the top 10 world headlines next to the globe</summary></key>
+  <key name="show-favorite-labels" type="b"><default>true</default><summary>Show favorite names on the globe</summary></key>
+  <key name="show-weather" type="b"><default>true</default><summary>Show the weather on the globe (clouds, rain, snow, storms)</summary><description>Data from Open-Meteo, updated every 3 hours while the globe is visible.</description></key>
+  <key name="show-extremes" type="b"><default>true</default><summary>Show extreme events on the globe (cyclones, severe storms, strong winds, extreme heat and cold)</summary></key>
+  <key name="show-cables" type="b"><default>true</default><summary>Show submarine internet cables on the globe</summary><description>Routes from the TeleGeography Submarine Cable Map, downloaded once a month (about 750 KB). Click a cable to see the companies that own it; those details are downloaded when you click.</description></key>
+  <key name="show-top-badges" type="b"><default>true</default><summary>Highlight the countries of the world headlines on the globe</summary></key>
+  <key name="show-country-names" type="b"><default>true</default><summary>Show country names on the globe</summary></key>
+  <key name="context-grounding" type="b"><default>false</default><summary>AI context: Google Search (paid on 3.x models)</summary><description>Off: the context uses the headlines and summaries Globo Vivo already collected. On: Gemini also searches Google (billed separately on 3.x models).</description></key>
+  <key name="gemini-model" type="s"><default>'auto'</default><summary>Gemini model for the context</summary><description>'auto': the first one available for your key (3.5 Flash-Lite, 3.1 Flash-Lite, 3.8 Flash, 2.5 Flash-Lite). Or a model id.</description></key>
+  <key name="gemini-model-working" type="s"><default>''</default><summary>Internal: last Gemini model that answered</summary></key>
+  <key name="gemini-key-revision" type="i"><default>0</default><summary>Internal: the Gemini API key changed</summary></key>
+  <key name="gemini-api-key" type="s"><default>''</default><summary>Internal: Gemini API key, only when the GNOME keyring is not available</summary></key>
+  <key name="clear-cache-completed" type="i"><default>-1</default><summary>Internal cache cleanup acknowledgement</summary></key>
+  <key name="clear-cache-request" type="i"><default>0</default><summary>Internal: request to clear the cache</summary></key>
+  <key name="longitude" type="d"><range min="-180.0" max="180.0"/><default>0.0</default><summary>Center longitude</summary></key>
+  <key name="latitude" type="d"><range min="-90.0" max="90.0"/><default>20.0</default><summary>Center latitude</summary></key>
+  <key name="zoom" type="d"><range min="0.65" max="6.0"/><default>1.0</default><summary>Globe zoom</summary></key>
+  <key name="show-indicator" type="b"><default>true</default><summary>Icon in the top bar</summary></key>
+  <key name="show-hints" type="b"><default>true</default><summary>Show a usage tip at the bottom</summary></key>
+  <key name="show-graticule" type="b"><default>false</default><summary>Show latitude and longitude lines</summary></key>
+  <key name="show-on-all-monitors" type="b"><default>false</default><summary>Draw on every monitor</summary></key>
+   <key name="globo-vivo-search" type="as"><default>['&lt;Super&gt;&lt;Shift&gt;g']</default><summary>Focus the globe search</summary></key>
+ </schema>
+</schemalist>

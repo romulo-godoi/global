@@ -1,0 +1,413 @@
+/* Globo Vivo — "atlas noturno"
+ *
+ * Paleta
+ *   tinta     #0B1E33  fundo do cartão (azul do oceano profundo)
+ *   pergaminho #F1E6CC  texto principal (a mesma cor dos continentes)
+ *   névoa     #9DB3C7  texto secundário
+ *   âmbar     #F2A65A  crepúsculo: único destaque (ação principal, favoritos, "hoje")
+ *   ardósia   #5F7488  estados neutros
+ *
+ * Tipografia
+ *   Notícia (país e manchetes): a serifada do sistema, como num jornal
+ *   (font-family: serif — o fontconfig escolhe a instalada, ex.: Noto Serif).
+ *   Interface (status, botões, fontes): a sans do sistema.
+ */
+
+.globo-vivo-card {
+  background-color: rgba(11, 30, 51, 0.95);
+  border: 1px solid rgba(241, 230, 204, 0.10);
+  border-radius: 20px;
+  padding: 18px 20px 20px 22px;
+  spacing: 10px;
+  box-shadow: 0 18px 48px rgba(1, 6, 14, 0.55);
+  color: #F1E6CC;
+}
+
+.globo-vivo-heading { spacing: 2px; }
+
+.globo-vivo-country {
+  font-family: serif;
+  font-size: 22pt;
+  font-weight: 600;
+  color: #F7EEDB;
+  padding-top: 2px;
+}
+
+.globo-vivo-card-body { spacing: 10px; padding-right: 6px; }
+
+.globo-vivo-status-row { spacing: 8px; }
+.globo-vivo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  background-color: #5F7488;
+}
+.globo-vivo-dot.fresh   { background-color: #F2A65A; box-shadow: 0 0 6px rgba(242, 166, 90, 0.75); }
+.globo-vivo-dot.recent  { background-color: #CDB98E; }
+.globo-vivo-dot.old     { background-color: #5F7488; }
+.globo-vivo-dot.loading { background-color: #7FA6C4; }
+.globo-vivo-dot.problem { background-color: #D9755F; }
+
+.globo-vivo-status {
+  color: #9DB3C7;
+  font-size: 9.5pt;
+}
+
+.globo-vivo-headline {
+  font-family: serif;
+  font-size: 15pt;
+  font-weight: 600;
+  color: #F1E6CC;
+  padding: 2px 0 0 0;
+}
+
+.globo-vivo-original {
+  font-family: serif;
+  font-style: italic;
+  font-size: 9.5pt;
+  color: #8EA3B8;
+  padding-left: 10px;
+  border-left: 2px solid rgba(242, 166, 90, 0.45);
+}
+
+.globo-vivo-source {
+  color: #8EA3B8;
+  font-size: 9pt;
+}
+
+.globo-vivo-actions { spacing: 8px; padding-top: 4px; }
+
+.globo-vivo-main-button,
+.globo-vivo-quiet-button {
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 10pt;
+  font-weight: bold;
+}
+.globo-vivo-main-button { background-color: #F2A65A; color: #1E1407; }
+.globo-vivo-main-button:hover { background-color: #F6BA7A; }
+.globo-vivo-main-button:active { background-color: #E0914A; }
+.globo-vivo-quiet-button {
+  background-color: transparent;
+  color: #D7E2EC;
+  border: 1px solid rgba(215, 226, 236, 0.22);
+}
+.globo-vivo-quiet-button:hover { background-color: rgba(215, 226, 236, 0.08); }
+.globo-vivo-quiet-button:insensitive { color: rgba(215, 226, 236, 0.4); border-color: rgba(215, 226, 236, 0.1); }
+.globo-vivo-main-button:focus,
+.globo-vivo-quiet-button:focus,
+.globo-vivo-icon-button:focus,
+.globo-vivo-extra:focus { box-shadow: inset 0 0 0 2px rgba(242, 166, 90, 0.8); }
+
+.globo-vivo-icon-button {
+  color: #9DB3C7;
+  border-radius: 999px;
+  padding: 0 8px;
+  min-width: 18px;
+  font-size: 15pt;
+  font-weight: normal;
+}
+.globo-vivo-close { font-size: 18pt; }
+.globo-vivo-icon-button:hover { background-color: rgba(241, 230, 204, 0.08); color: #F1E6CC; }
+.globo-vivo-icon-button.active { color: #F2A65A; }
+
+.globo-vivo-extras {
+  spacing: 2px;
+  padding-top: 12px;
+  margin-top: 4px;
+  border-top: 1px solid rgba(241, 230, 204, 0.10);
+}
+.globo-vivo-extras-title {
+  color: #9DB3C7;
+  font-size: 9pt;
+  font-weight: bold;
+  padding: 0 0 4px 8px;
+}
+.globo-vivo-extra { border-radius: 12px; padding: 7px 8px; }
+.globo-vivo-extra:hover { background-color: rgba(241, 230, 204, 0.06); }
+.globo-vivo-extra-title {
+  font-family: serif;
+  color: #E6DCC4;
+  font-size: 10.5pt;
+}
+.globo-vivo-extra-meta { color: #7F95AA; font-size: 8.5pt; padding-top: 2px; }
+
+/* Legenda do papel de parede */
+.globo-vivo-caption { spacing: 4px; }
+.globo-vivo-title {
+  font-family: serif;
+  font-size: 26pt;
+  font-weight: 600;
+  color: #F1E6CC;
+}
+.globo-vivo-sun { color: #C9B48A; font-size: 10.5pt; }
+.globo-vivo-hint { color: rgba(157, 179, 199, 0.75); font-size: 9.5pt; }
+
+/* Dica sobre o globo: uma etiqueta de pergaminho, como um rótulo de atlas */
+.globo-vivo-tooltip {
+  background-color: rgba(241, 230, 204, 0.96);
+  color: #1B2A3A;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 10pt;
+  font-weight: bold;
+  box-shadow: 0 4px 14px rgba(1, 6, 14, 0.45);
+}
+
+/* Menu da barra superior */
+.globo-vivo-menu-header { font-size: 9pt; font-weight: bold; color: #9AA8B8; }
+.globo-vivo-menu-hint { font-size: 9.5pt; color: #9AA8B8; }
+.globo-vivo-fav-item { spacing: 12px; }
+.globo-vivo-fav-name { font-weight: bold; }
+.globo-vivo-fav-time { font-size: 8.5pt; color: #9AA8B8; padding-left: 12px; }
+.globo-vivo-fav-headline {
+  font-family: serif;
+  font-size: 10pt;
+  max-width: 30em;
+  color: #D5DCE4;
+  padding-top: 2px;
+}
+.globo-vivo-fav-headline.dim { color: #8A96A5; font-style: italic; }
+.globo-vivo-menu-open {
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 9pt;
+  font-weight: bold;
+  color: #1E1407;
+  background-color: #F2A65A;
+}
+.globo-vivo-menu-open:hover { background-color: #F6BA7A; }
+
+/* Manchetes do mundo: coluna à direita do globo */
+.globo-vivo-world {
+  background-color: rgba(11, 30, 51, 0.72);
+  border: 1px solid rgba(241, 230, 204, 0.08);
+  border-radius: 20px;
+  padding: 20px 14px 14px 18px;
+  spacing: 12px;
+}
+.globo-vivo-world-head { spacing: 12px; padding-right: 6px; }
+.globo-vivo-world-title {
+  font-family: serif;
+  font-size: 19pt;
+  font-weight: 600;
+  color: #F1E6CC;
+}
+.globo-vivo-world-status { color: #9DB3C7; font-size: 9pt; padding-top: 3px; }
+.globo-vivo-small-button { padding: 5px 12px; font-size: 9pt; }
+.globo-vivo-world-list { spacing: 2px; padding-right: 8px; }
+.globo-vivo-world-row {
+  spacing: 6px;
+  padding: 8px 0 9px 0;
+  border-bottom: 1px solid rgba(241, 230, 204, 0.06);
+}
+.globo-vivo-world-rank {
+  font-family: serif;
+  font-size: 15pt;
+  font-weight: 600;
+  color: #F2A65A;
+  min-width: 26px;
+  padding-top: 4px;
+}
+.globo-vivo-world-article { border-radius: 10px; padding: 4px 6px; }
+.globo-vivo-world-article:hover { background-color: rgba(241, 230, 204, 0.06); }
+.globo-vivo-world-headline {
+  font-family: serif;
+  font-size: 11pt;
+  color: #EDE3CB;
+}
+.globo-vivo-world-meta { color: #7F95AA; font-size: 8.5pt; padding-top: 3px; }
+.globo-vivo-world-place {
+  border-radius: 10px;
+  padding: 5px 4px;
+  width: 90px;
+}
+.globo-vivo-world-place:hover { background-color: rgba(242, 166, 90, 0.12); }
+.globo-vivo-world-flag { font-size: 20pt; }
+.globo-vivo-world-country { color: #C9B48A; font-size: 8.5pt; font-weight: bold; text-align: center; }
+.globo-vivo-world-article:focus,
+.globo-vivo-world-place:focus { box-shadow: inset 0 0 0 2px rgba(242, 166, 90, 0.8); }
+
+/* Horário local (país aberto, favoritos, manchetes do mundo) */
+.globo-vivo-clock { color: #F2C08A; font-size: 10pt; padding-top: 1px; }
+.globo-vivo-world-time { color: #F2A65A; font-size: 9pt; font-weight: bold; padding-top: 1px; }
+.globo-vivo-fav-clock { color: #F2A65A; font-size: 9pt; font-weight: bold; padding-left: 10px; }
+.globo-vivo-world-day { color: #C9B48A; font-size: 7.5pt; font-weight: bold; }
+
+/* Botão alternável (Contexto aberto) */
+.globo-vivo-quiet-button:checked {
+  background-color: rgba(242, 166, 90, 0.14);
+  border-color: rgba(242, 166, 90, 0.55);
+  color: #F6C690;
+}
+
+/* Contexto por IA: uma nota de margem, em pergaminho translúcido */
+.globo-vivo-context {
+  spacing: 9px;
+  padding: 12px 14px 13px 14px;
+  margin-top: 2px;
+  border-radius: 14px;
+  background-color: rgba(241, 230, 204, 0.055);
+  border: 1px solid rgba(241, 230, 204, 0.08);
+}
+.globo-vivo-context-head { spacing: 8px; }
+.globo-vivo-context-title { color: #F2C08A; font-size: 9pt; font-weight: bold; }
+.globo-vivo-context-text {
+  font-family: serif;
+  font-size: 10.5pt;
+  color: #E9DFC7;
+}
+.globo-vivo-context-text.dim { font-family: sans-serif; font-style: italic; font-size: 9.5pt; color: #9DB3C7; }
+.globo-vivo-context-links { spacing: 6px; padding-top: 2px; }
+.globo-vivo-links-title { color: #9DB3C7; font-size: 8.5pt; font-weight: bold; padding-top: 2px; }
+
+.globo-vivo-link {
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 8.5pt;
+  color: #D7E2EC;
+  background-color: rgba(215, 226, 236, 0.07);
+  border: 1px solid rgba(215, 226, 236, 0.14);
+}
+.globo-vivo-link:hover { background-color: rgba(242, 166, 90, 0.14); border-color: rgba(242, 166, 90, 0.45); color: #F6C690; }
+.globo-vivo-link:focus { box-shadow: inset 0 0 0 2px rgba(242, 166, 90, 0.8); }
+.globo-vivo-context-note { color: #7F95AA; font-size: 8pt; font-style: italic; }
+
+/* Notícia aberta do top 10 */
+.globo-vivo-story-rank {
+  font-family: serif;
+  font-size: 22pt;
+  font-weight: 600;
+  color: #F2A65A;
+  padding-right: 10px;
+}
+
+.globo-vivo-pills { spacing: 6px; }
+.globo-vivo-pill-row { spacing: 6px; }
+
+/* Tempo */
+.globo-vivo-weather { color: #A9C7DD; font-size: 9.5pt; }
+/* Tempo no cartão do país: ícone grande e informações com símbolos */
+.globo-vivo-weather-box {
+  spacing: 8px;
+  padding: 10px 12px 10px 8px;
+  border-radius: 14px;
+  background-color: rgba(169, 199, 221, 0.07);
+}
+.globo-vivo-weather-main { spacing: 10px; }
+.globo-vivo-weather-headline { spacing: 8px; }
+.globo-vivo-weather-temp { color: #F1E6CC; font-size: 19pt; font-weight: 600; }
+.globo-vivo-weather-where { color: rgba(157, 179, 199, 0.85); font-size: 8.5pt; padding-bottom: 4px; }
+.globo-vivo-weather-cond { color: #A9C7DD; font-size: 10pt; }
+.globo-vivo-weather-stats { spacing: 6px; padding-left: 4px; }
+.globo-vivo-weather-stats-row { spacing: 0; }
+.globo-vivo-weather-stat { spacing: 6px; }
+.globo-vivo-weather-stat-value { color: #F1E6CC; font-size: 9.5pt; font-weight: 600; }
+.globo-vivo-weather-stat-label { color: rgba(157, 179, 199, 0.85); font-size: 8pt; }
+.globo-vivo-weather-alerts { spacing: 4px; }
+.globo-vivo-weather-alert { spacing: 8px; }
+.globo-vivo-weather-alert-text { color: #F2B98A; font-size: 9.5pt; }
+.globo-vivo-weather-note { color: rgba(157, 179, 199, 0.8); font-size: 9pt; }
+.globo-vivo-events-note { color: #F2B98A; font-size: 9pt; }
+
+/* Apresentação (primeira vez): o mesmo cartão, com mais respiro */
+.globo-vivo-welcome { spacing: 12px; padding: 24px 24px 20px 26px; }
+.globo-vivo-welcome-title {
+  font-family: serif;
+  font-size: 20pt;
+  font-weight: 600;
+  color: #F7EEDB;
+}
+.globo-vivo-welcome-lead { color: #C9D6E2; font-size: 10.5pt; padding-bottom: 4px; }
+.globo-vivo-welcome-section { color: #F1E6CC; font-size: 10.5pt; font-weight: bold; padding-top: 8px; }
+.globo-vivo-welcome-note { color: #8EA3B8; font-size: 9pt; }
+.globo-vivo-welcome-country {
+  font-family: serif;
+  font-size: 16pt;
+  font-weight: 600;
+  color: #F6C690;
+  padding: 4px 0;
+}
+.globo-vivo-welcome-tip { color: #D7E2EC; font-size: 10pt; padding: 2px 0; }
+.globo-vivo-welcome-pill { padding: 6px 13px; font-size: 9.5pt; font-weight: normal; }
+.globo-vivo-welcome-footer { spacing: 8px; padding-top: 14px; }
+.globo-vivo-welcome-step { color: #6F8499; font-size: 9pt; }
+
+/* Apresentação em telas baixas (ou países com muitos fusos): mais compacta */
+.globo-vivo-welcome.compact { spacing: 8px; padding-top: 18px; padding-bottom: 16px; }
+.globo-vivo-welcome.compact .globo-vivo-welcome-pill { padding: 3px 9px; font-size: 9pt; }
+.globo-vivo-welcome.compact .globo-vivo-welcome-section { padding-top: 4px; }
+.globo-vivo-welcome.compact .globo-vivo-welcome-footer { padding-top: 6px; }
+.globo-vivo-refresh { padding: 6px 13px; font-size: 13pt; font-weight: normal; }
+
+/* Foto da notícia */
+.globo-vivo-photo {
+  background-size: cover;
+  border-radius: 12px;
+  margin: 2px 0 2px 0;
+}
+
+/* Busca de países (topo da coluna) */
+.globo-vivo-search {
+  background-color: rgba(11, 30, 51, 0.82);
+  border: 1px solid rgba(241, 230, 204, 0.12);
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: #F1E6CC;
+  caret-color: #F2A65A;
+  selection-background-color: rgba(242, 166, 90, 0.35);
+  selected-color: #F7EEDB;
+  font-size: 10.5pt;
+  box-shadow: 0 8px 24px rgba(1, 6, 14, 0.35);
+}
+.globo-vivo-search:hover { border-color: rgba(241, 230, 204, 0.22); }
+.globo-vivo-search:focus { border-color: rgba(242, 166, 90, 0.7); background-color: rgba(11, 30, 51, 0.95); }
+.globo-vivo-search StLabel.hint-text { color: rgba(201, 214, 226, 0.55); }
+.globo-vivo-search-icon { icon-size: 16px; color: #9DB3C7; padding: 0 4px; }
+.globo-vivo-search-results {
+  background-color: rgba(11, 30, 51, 0.97);
+  border: 1px solid rgba(241, 230, 204, 0.12);
+  border-radius: 16px;
+  padding: 6px;
+  spacing: 2px;
+  box-shadow: 0 18px 48px rgba(1, 6, 14, 0.55);
+}
+.globo-vivo-search-result { border-radius: 10px; padding: 7px 10px; }
+.globo-vivo-search-result:hover,
+.globo-vivo-search-result:selected { background-color: rgba(242, 166, 90, 0.14); }
+.globo-vivo-search-row { spacing: 10px; }
+.globo-vivo-search-flag { font-size: 15pt; }
+.globo-vivo-search-name { color: #F1E6CC; font-size: 10.5pt; font-weight: bold; }
+.globo-vivo-search-alt { color: #7F95AA; font-size: 9pt; }
+.globo-vivo-search-empty { color: #8EA3B8; font-size: 9.5pt; padding: 8px 10px; }
+
+/* Legenda dos ícones do tempo e dos eventos */
+.globo-vivo-legend-button { margin-top: 6px; padding: 4px 12px; font-size: 9pt; }
+.globo-vivo-legend {
+  background-color: rgba(11, 30, 51, 0.94);
+  border: 1px solid rgba(241, 230, 204, 0.12);
+  border-radius: 16px;
+  padding: 14px 14px 14px 14px;
+  box-shadow: 0 14px 40px rgba(1, 6, 14, 0.5);
+}
+.globo-vivo-legend-list { spacing: 8px; padding-right: 6px; }
+.globo-vivo-legend-row { spacing: 10px; }
+.globo-vivo-legend-name { color: #F1E6CC; font-size: 9.5pt; font-weight: bold; }
+.globo-vivo-legend-text { color: #9DB3C7; font-size: 8.5pt; }
+.globo-vivo-legend-note { color: rgba(157, 179, 199, 0.75); font-size: 8pt; padding-top: 4px; }
+
+/* Cartão de cabo submarino */
+.globo-vivo-cable-swatch { margin-right: 10px; }
+.globo-vivo-cable-facts { color: #A9C7DD; font-size: 9.5pt; padding-bottom: 4px; }
+.globo-vivo-cable-owners { spacing: 5px; padding: 2px 0 6px 0; }
+.globo-vivo-cable-owner {
+  color: #F1E6CC;
+  font-size: 10pt;
+  padding: 2px 0 2px 10px;
+  border-left: 2px solid rgba(242, 185, 138, 0.75);
+}
+.globo-vivo-cable-landings { spacing: 5px; padding: 2px 0 8px 0; }
+.globo-vivo-cable-landing { color: #D9E4EC; font-size: 9.5pt; }
+
+.globo-vivo-welcome-body { spacing: 12px; }
+.globo-vivo-welcome.compact .globo-vivo-welcome-body { spacing: 8px; }

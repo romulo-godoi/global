@@ -1,0 +1,2361 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: globo-vivo 4.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-09 21:29-0300\n"
+"PO-Revision-Date: 2026-11-02 10:00+0000\n"
+"Last-Translator: Globo Vivo\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: clima.js:98
+msgid "Hurricane"
+msgstr "Ouragan"
+
+#: clima.js:98
+msgid "Typhoon"
+msgstr "Typhon"
+
+#: clima.js:98
+msgid "Cyclone"
+msgstr "Cyclone"
+
+#: clima.js:302
+msgid "{name}: winds of {wind}, gusts of {gust}, pressure {pressure} hPa"
+msgstr ""
+"{name} : vents de {wind}, rafales de {gust}, pression de {pressure} hPa"
+
+#: clima.js:303
+msgid "Tropical storm: winds of {wind}, pressure {pressure} hPa"
+msgstr "Tempête tropicale : vents de {wind}, pression de {pressure} hPa"
+
+#: clima.js:304
+msgid ""
+"Severe thunderstorms with hail: very unstable atmosphere, risk of strong "
+"gusts and tornadoes"
+msgstr ""
+"Orages violents avec grêle : atmosphère très instable, risque de fortes "
+"rafales et de tornades"
+
+#: clima.js:305
+msgid ""
+"Severe thunderstorms: very unstable atmosphere, risk of strong gusts and "
+"tornadoes"
+msgstr ""
+"Orages violents : atmosphère très instable, risque de fortes rafales et de "
+"tornades"
+
+#: clima.js:306
+msgid "Windstorm: gusts of {gust}"
+msgstr "Tempête de vent : rafales de {gust}"
+
+#: clima.js:307
+msgid "Blizzard: snow with gusts of {gust}"
+msgstr "Blizzard : neige avec rafales de {gust}"
+
+#: clima.js:308
+msgid "Intense rain: {rate}"
+msgstr "Pluie intense : {rate}"
+
+#: clima.js:309
+msgid "Extreme heat: {temperature}"
+msgstr "Chaleur extrême : {temperature}"
+
+#: clima.js:310
+msgid "Extreme cold: {temperature}"
+msgstr "Froid extrême : {temperature}"
+
+#: clima.js:311
+msgid "Thunderstorms: gusts of {gust}"
+msgstr "Orages : rafales de {gust}"
+
+#: clima.js:311 clima.js:487
+msgid "Thunderstorms"
+msgstr "Orages"
+
+#: clima.js:312
+msgid "Extreme event"
+msgstr "Événement extrême"
+
+#: clima.js:320
+msgid "Approximate location (10° grid)"
+msgstr "Position approximative (grille de 10°)"
+
+#: clima.js:333
+msgid "{n} hurricane"
+msgid_plural "{n} hurricanes"
+msgstr[0] "{n} ouragan"
+msgstr[1] "{n} ouragans"
+
+#: clima.js:334
+msgid "{n} typhoon"
+msgid_plural "{n} typhoons"
+msgstr[0] "{n} typhon"
+msgstr[1] "{n} typhons"
+
+#: clima.js:335
+msgid "{n} cyclone"
+msgid_plural "{n} cyclones"
+msgstr[0] "{n} cyclone"
+msgstr[1] "{n} cyclones"
+
+#: clima.js:336
+msgid "{n} tropical storm"
+msgid_plural "{n} tropical storms"
+msgstr[0] "{n} tempête tropicale"
+msgstr[1] "{n} tempêtes tropicales"
+
+#: clima.js:337
+msgid "{n} area of severe thunderstorms"
+msgid_plural "{n} areas of severe thunderstorms"
+msgstr[0] "{n} zone d’orages violents"
+msgstr[1] "{n} zones d’orages violents"
+
+#: clima.js:338
+msgid "{n} windstorm"
+msgid_plural "{n} windstorms"
+msgstr[0] "{n} tempête de vent"
+msgstr[1] "{n} tempêtes de vent"
+
+#: clima.js:339
+msgid "{n} blizzard"
+msgid_plural "{n} blizzards"
+msgstr[0] "{n} blizzard"
+msgstr[1] "{n} blizzards"
+
+#: clima.js:340
+msgid "{n} area of intense rain"
+msgid_plural "{n} areas of intense rain"
+msgstr[0] "{n} zone de pluie intense"
+msgstr[1] "{n} zones de pluie intense"
+
+#: clima.js:341
+msgid "{n} area of thunderstorms"
+msgid_plural "{n} areas of thunderstorms"
+msgstr[0] "{n} zone d’orages"
+msgstr[1] "{n} zones d’orages"
+
+#: clima.js:342
+msgid "extreme heat in {n} region"
+msgid_plural "extreme heat in {n} regions"
+msgstr[0] "chaleur extrême dans {n} région"
+msgstr[1] "chaleur extrême dans {n} régions"
+
+#: clima.js:343
+msgid "extreme cold in {n} region"
+msgid_plural "extreme cold in {n} regions"
+msgstr[0] "froid extrême dans {n} région"
+msgstr[1] "froid extrême dans {n} régions"
+
+#: clima.js:370
+msgid "clear sky"
+msgstr "ciel dégagé"
+
+#: clima.js:370
+msgid "mainly clear"
+msgstr "plutôt dégagé"
+
+#: clima.js:370
+msgid "partly cloudy"
+msgstr "partiellement nuageux"
+
+#: clima.js:370
+msgid "overcast"
+msgstr "couvert"
+
+#: clima.js:371
+msgid "fog"
+msgstr "brouillard"
+
+#: clima.js:371
+msgid "freezing fog"
+msgstr "brouillard givrant"
+
+#: clima.js:372
+msgid "light drizzle"
+msgstr "bruine légère"
+
+#: clima.js:372
+msgid "drizzle"
+msgstr "bruine"
+
+#: clima.js:372
+msgid "heavy drizzle"
+msgstr "bruine forte"
+
+#: clima.js:372
+msgid "freezing drizzle"
+msgstr "bruine verglaçante"
+
+#: clima.js:372
+msgid "heavy freezing drizzle"
+msgstr "bruine verglaçante forte"
+
+#: clima.js:373
+msgid "light rain"
+msgstr "pluie légère"
+
+#: clima.js:373
+msgid "rain"
+msgstr "pluie"
+
+#: clima.js:373
+msgid "heavy rain"
+msgstr "pluie forte"
+
+#: clima.js:373
+msgid "freezing rain"
+msgstr "pluie verglaçante"
+
+#: clima.js:373
+msgid "heavy freezing rain"
+msgstr "pluie verglaçante forte"
+
+#: clima.js:374
+msgid "light snow"
+msgstr "neige légère"
+
+#: clima.js:374
+msgid "snow"
+msgstr "neige"
+
+#: clima.js:374
+msgid "heavy snow"
+msgstr "neige forte"
+
+#: clima.js:374
+msgid "snow grains"
+msgstr "neige en grains"
+
+#: clima.js:375
+msgid "rain showers"
+msgstr "averses"
+
+#: clima.js:375
+msgid "heavy rain showers"
+msgstr "averses fortes"
+
+#: clima.js:375
+msgid "violent rain showers"
+msgstr "averses violentes"
+
+#: clima.js:376
+msgid "snow showers"
+msgstr "averses de neige"
+
+#: clima.js:376
+msgid "heavy snow showers"
+msgstr "fortes averses de neige"
+
+#: clima.js:377
+msgid "thunderstorms"
+msgstr "orages"
+
+#: clima.js:377
+msgid "thunderstorms with hail"
+msgstr "orages avec grêle"
+
+#: clima.js:377
+msgid "severe thunderstorms with hail"
+msgstr "orages violents avec grêle"
+
+#: clima.js:381
+msgid "clear sky (night)"
+msgstr "ciel dégagé (nuit)"
+
+#: clima.js:382
+msgid "unknown weather"
+msgstr "temps inconnu"
+
+#: clima.js:415
+msgid "{n} mph"
+msgstr "{n} mph"
+
+#: clima.js:415
+msgid "{n} km/h"
+msgstr "{n} km/h"
+
+#: clima.js:419
+msgid "{n} in per hour"
+msgstr "{n} po par heure"
+
+#: clima.js:420
+msgid "{n} mm per hour"
+msgstr "{n} mm par heure"
+
+#: clima.js:427
+msgid "feels like {temperature}"
+msgstr "ressenti {temperature}"
+
+#: clima.js:428
+msgid "wind {speed}"
+msgstr "vent {speed}"
+
+#: clima.js:429
+msgid "Now: {conditions}."
+msgstr "Maintenant : {conditions}."
+
+#: clima.js:432
+msgid "{min} to {max}"
+msgstr "{min} à {max}"
+
+#: clima.js:433
+msgid "{n}% chance of rain"
+msgstr "{n} % de risque de pluie"
+
+#: clima.js:434
+msgid "Today: {forecast}."
+msgstr "Aujourd’hui : {forecast}."
+
+#: clima.js:462
+msgid "Feels like"
+msgstr "Ressenti"
+
+#: clima.js:464
+msgid "Wind"
+msgstr "Vent"
+
+#. Translators: short label under the chance of rain (e.g. "60%"), next to an
+#. umbrella icon.
+#: clima.js:467
+msgid "Chance of rain"
+msgstr "Pluie"
+
+#: clima.js:470
+msgid "Today"
+msgstr "Aujourd’hui"
+
+#: clima.js:480
+msgid "Hurricane, typhoon or cyclone"
+msgstr "Ouragan, typhon ou cyclone"
+
+#: clima.js:481
+msgid ""
+"Tropical cyclone: winds of {wind} or more, or pressure of {pressure} hPa or "
+"less. The name depends on the ocean."
+msgstr ""
+"Cyclone tropical : vents de {wind} ou plus, ou pression de {pressure} hPa ou"
+" moins. Le nom dépend de l’océan."
+
+#: clima.js:483
+msgid "Tropical storm"
+msgstr "Tempête tropicale"
+
+#: clima.js:484
+msgid "Winds of {wind} or more and pressure of {pressure} hPa or less"
+msgstr "Vents de {wind} ou plus et pression de {pressure} hPa ou moins"
+
+#: clima.js:485
+msgid "Severe thunderstorms"
+msgstr "Orages violents"
+
+#: clima.js:486
+msgid ""
+"Hail, or a very unstable atmosphere: risk of strong gusts and tornadoes"
+msgstr ""
+"Grêle, ou atmosphère très instable : risque de fortes rafales et de tornades"
+
+#: clima.js:487
+msgid "Ordinary thunderstorms happening now"
+msgstr "Orages ordinaires en ce moment"
+
+#: clima.js:488
+msgid "Windstorm"
+msgstr "Tempête de vent"
+
+#: clima.js:488
+msgid "Gusts of {gust} or more"
+msgstr "Rafales de {gust} ou plus"
+
+#: clima.js:489
+msgid "Blizzard"
+msgstr "Blizzard"
+
+#: clima.js:489
+msgid "Snow with gusts of {gust} or more"
+msgstr "Neige avec rafales de {gust} ou plus"
+
+#: clima.js:490
+msgid "Intense rain"
+msgstr "Pluie intense"
+
+#: clima.js:490
+msgid "{rate} or more"
+msgstr "{rate} ou plus"
+
+#: clima.js:491
+msgid "Extreme heat"
+msgstr "Chaleur extrême"
+
+#: clima.js:491
+msgid "{temperature} or more"
+msgstr "{temperature} ou plus"
+
+#: clima.js:492
+msgid "Extreme cold"
+msgstr "Froid extrême"
+
+#: clima.js:492
+msgid "{temperature} or less"
+msgstr "{temperature} ou moins"
+
+#: clima.js:493
+msgid "Affected area"
+msgstr "Zone touchée"
+
+#: clima.js:493
+msgid "The shaded circle around an icon shows where the event was measured."
+msgstr "Le cercle ombré autour de l’icône montre où l’événement a été mesuré."
+
+#: clima.js:494
+msgid "Faded icon"
+msgstr "Icône estompée"
+
+#: clima.js:494
+msgid ""
+"Approximate location: the event is shown at the nearest point of the 10° "
+"grid."
+msgstr ""
+"Position approximative : l’événement est affiché au point le plus proche de "
+"la grille de 10°."
+
+#: clima.js:495
+msgid "Clouds"
+msgstr "Nuages"
+
+#: clima.js:495
+msgid "Cloud cover right now"
+msgstr "Couverture nuageuse en ce moment"
+
+#: clima.js:496
+msgid "Rain"
+msgstr "Pluie"
+
+#: clima.js:496
+msgid "Rain or drizzle right now"
+msgstr "Pluie ou bruine en ce moment"
+
+#: clima.js:497
+msgid "Snow"
+msgstr "Neige"
+
+#: clima.js:497
+msgid "Snow right now"
+msgstr "Neige en ce moment"
+
+#: contexto.js:191
+msgid ""
+"To see the context, add a Gemini API key in the Globo Vivo preferences."
+msgstr ""
+"Pour voir le contexte, ajoutez une clé d’API Gemini dans les préférences de "
+"Globo Vivo."
+
+#: contexto.js:192
+msgid "The Gemini API key was refused. Check the key in the preferences."
+msgstr ""
+"La clé d’API Gemini a été refusée. Vérifiez la clé dans les préférences."
+
+#: contexto.js:193
+msgid "The Gemini API usage limit was reached. Try again in a moment."
+msgstr ""
+"La limite d’utilisation de l’API Gemini est atteinte. Réessayez dans un "
+"instant."
+
+#: contexto.js:194
+msgid "The AI did not generate a context for this story."
+msgstr "L’IA n’a pas généré de contexte pour cet article."
+
+#: contexto.js:195 news.js:307 news.js:1147 news.js:1293 sources.js:491
+msgid "No internet connection."
+msgstr "Pas de connexion Internet."
+
+#: contexto.js:196
+msgid "The AI took too long to answer. Try again."
+msgstr "L’IA a mis trop de temps à répondre. Réessayez."
+
+#: contexto.js:197
+msgid "The Gemini service did not respond properly right now."
+msgstr "Le service Gemini n’a pas répondu correctement pour le moment."
+
+#: contexto.js:198
+msgid "The request to Gemini was refused."
+msgstr "La demande à Gemini a été refusée."
+
+#: contexto.js:199
+msgid ""
+"No Gemini model is available for this key. Check the project in Google AI "
+"Studio or choose another model in the preferences."
+msgstr ""
+"Aucun modèle Gemini n’est disponible pour cette clé. Vérifiez le projet dans"
+" Google AI Studio ou choisissez un autre modèle dans les préférences."
+
+#: extension.js:87
+msgid "now"
+msgstr "maintenant"
+
+#: extension.js:88
+msgid "{n} min ago"
+msgstr "il y a {n} min"
+
+#: extension.js:89
+msgid "{n} h ago"
+msgstr "il y a {n} h"
+
+#: extension.js:103
+msgid "today, {relative}"
+msgstr "aujourd’hui, {relative}"
+
+#: extension.js:104
+msgid "yesterday at {time}"
+msgstr "hier à {time}"
+
+#: extension.js:105
+msgid "on {date} at {time}"
+msgstr "le {date} à {time}"
+
+#: extension.js:156
+msgid "{source} and {n} more source"
+msgid_plural "{source} and {n} more sources"
+msgstr[0] "{source} et {n} autre source"
+msgstr[1] "{source} et {n} autres sources"
+
+#: extension.js:158
+msgid "{reach} in {n} regions"
+msgstr "{reach} dans {n} régions"
+
+#: extension.js:196
+msgid "Search for a country…"
+msgstr "Rechercher un pays…"
+
+#: extension.js:247
+msgid "No country found"
+msgstr "Aucun pays trouvé"
+
+#: extension.js:373
+msgid "Alert: {event}."
+msgstr "Alerte : {event}."
+
+#: extension.js:408
+msgid "central region"
+msgstr "région centrale"
+
+#: extension.js:494 extension.js:1249
+msgid "Close"
+msgstr "Fermer"
+
+#: extension.js:502 extension.js:626 extension.js:633
+msgid "Company responsible"
+msgid_plural "Companies responsible"
+msgstr[0] "Entreprise responsable"
+msgstr[1] "Entreprises responsables"
+
+#: extension.js:509
+msgid "Cable website"
+msgstr "Site du câble"
+
+#: extension.js:513
+msgid "Open in the TeleGeography map"
+msgstr "Ouvrir dans la carte de TeleGeography"
+
+#: extension.js:517 extension.js:809
+msgid "Try again"
+msgstr "Réessayer"
+
+#: extension.js:522
+msgid ""
+"Data: TeleGeography Submarine Cable Map. Routes are schematic, not the exact"
+" path on the seabed."
+msgstr ""
+"Données : Submarine Cable Map, de TeleGeography. Les tracés sont "
+"schématiques, pas le chemin exact au fond de la mer."
+
+#: extension.js:568
+msgid "Loading the companies…"
+msgstr "Chargement des entreprises…"
+
+#: extension.js:578
+msgid "Could not load the details of this cable now."
+msgstr "Impossible de charger les détails de ce câble pour le moment."
+
+#. Translators: a quarter of a year, e.g. "Q1 2030" (in Portuguese, "1º
+#. trimestre de 2030").
+#: extension.js:606
+msgid "Q{n} {year}"
+msgstr "{n}e trimestre {year}"
+
+#: extension.js:608
+msgid "Planned for {date}"
+msgstr "Prévu pour {date}"
+
+#: extension.js:608
+msgid "Planned"
+msgstr "Prévu"
+
+#: extension.js:609
+msgid "In service since {year}"
+msgstr "En service depuis {year}"
+
+#: extension.js:609
+msgid "In service"
+msgstr "En service"
+
+#: extension.js:616
+msgid "{length} mi long"
+msgstr "{length} mi de long"
+
+#: extension.js:616
+msgid "{length} km long"
+msgstr "{length} km de long"
+
+#: extension.js:620
+msgid "{n} landing point"
+msgid_plural "{n} landing points"
+msgstr[0] "{n} point d’atterrissement"
+msgstr[1] "{n} points d’atterrissement"
+
+#: extension.js:634
+msgid "Not informed by the source."
+msgstr "Non indiqué par la source."
+
+#: extension.js:637
+msgid "Built by {suppliers}."
+msgstr "Construit par {suppliers}."
+
+#: extension.js:642
+msgid "Lands in {n} country"
+msgid_plural "Lands in {n} countries"
+msgstr[0] "Arrive dans {n} pays"
+msgstr[1] "Arrive dans {n} pays"
+
+#: extension.js:648
+msgid "{country}: {cities}"
+msgstr "{country} : {cities}"
+
+#: extension.js:709 extension.js:1278
+msgid "Context"
+msgstr "Contexte"
+
+#: extension.js:765
+msgid "Generating the context with AI…"
+msgstr "Génération du contexte par IA…"
+
+#: extension.js:790
+msgid ""
+"Generated by AI ({model}) with Google Search, {when}. It may contain errors;"
+" check the sources."
+msgstr ""
+"Généré par IA ({model}) avec la recherche Google, {when}. Peut contenir des "
+"erreurs ; vérifiez dans les sources."
+
+#: extension.js:791
+msgid ""
+"Generated by AI ({model}) from the story collected by Globo Vivo, {when}. It"
+" may contain errors; check the sources."
+msgid_plural ""
+"Generated by AI ({model}) from {n} versions of the story collected by Globo "
+"Vivo, {when}. It may contain errors; check the sources."
+msgstr[0] ""
+"Généré par IA ({model}) à partir de l’article collecté par Globo Vivo, "
+"{when}. Peut contenir des erreurs ; vérifiez dans les sources."
+msgstr[1] ""
+"Généré par IA ({model}) à partir de {n} versions de l’article collectées par"
+" Globo Vivo, {when}. Peut contenir des erreurs ; vérifiez dans les sources."
+
+#: extension.js:806
+msgid "Open preferences"
+msgstr "Ouvrir les préférences"
+
+#: extension.js:822
+msgid "Sources of the story"
+msgstr "Sources de l’article"
+
+#: extension.js:823
+msgid "Sites consulted by the AI"
+msgstr "Sites consultés par l’IA"
+
+#: extension.js:824
+msgid "Google searches"
+msgstr "Recherches Google"
+
+#: extension.js:835
+msgid "Open {name}"
+msgstr "Ouvrir {name}"
+
+#: extension.js:964 prefsFontes.js:151 prefsFontes.js:225 prefsFontes.js:249
+msgid "World headlines"
+msgstr "Titres du monde"
+
+#: extension.js:965
+msgid "Loading…"
+msgstr "Chargement…"
+
+#: extension.js:968 extension.js:1286
+msgid "Refresh"
+msgstr "Actualiser"
+
+#: extension.js:997
+msgid "Looking for the most important headlines of the day…"
+msgstr "Recherche des titres les plus importants du jour…"
+
+#: extension.js:1002 extension.js:1648
+msgid "Updating…"
+msgstr "Actualisation…"
+
+#: extension.js:1003
+msgid "Could not load."
+msgstr "Impossible de charger."
+
+#: extension.js:1005
+msgid "No update right now. List saved at {time}."
+msgstr "Pas de mise à jour pour l’instant. Liste enregistrée à {time}."
+
+#: extension.js:1007
+msgid ""
+"The {n} most featured by {sources} sources from {regions} regions, at {time}"
+msgstr ""
+"Les {n} plus mis en avant par {sources} sources de {regions} régions, à "
+"{time}"
+
+#: extension.js:1009
+msgid "The {n} top stories of the day (Google News), at {time}"
+msgstr "Les {n} principaux titres du jour (Google Actualités), à {time}"
+
+#: extension.js:1046 extension.js:1185
+msgid "World"
+msgstr "Monde"
+
+#: extension.js:1073
+msgid "Show {country} on the globe"
+msgstr "Montrer {country} sur le globe"
+
+#: extension.js:1073
+msgid "Story without a defined country"
+msgstr "Article sans pays défini"
+
+#: extension.js:1127 welcome.js:247 welcome.js:262
+msgid "Back"
+msgstr "Retour"
+
+#: extension.js:1128
+msgid "Back to the world headlines"
+msgstr "Retour aux titres du monde"
+
+#: extension.js:1138 extension.js:1273
+msgid "Read story"
+msgstr "Lire l’article"
+
+#: extension.js:1142
+msgid "Show on globe"
+msgstr "Voir sur le globe"
+
+#: extension.js:1242 prefs.js:503
+msgid "Add to favorites"
+msgstr "Ajouter aux favoris"
+
+#: extension.js:1279
+msgid "Context of the story, generated by AI"
+msgstr "Contexte de l’article, généré par IA"
+
+#: extension.js:1338 extension.js:1372
+msgid "Icon legend"
+msgstr "Légende des icônes"
+
+#: extension.js:1353
+msgid ""
+"Drag to rotate. Click a country to read its headline; right-click to add it "
+"to favorites."
+msgstr ""
+"Faites glisser pour tourner. Cliquez sur un pays pour lire son titre ; clic "
+"droit pour l’ajouter aux favoris."
+
+#: extension.js:1376
+msgid "Hide legend"
+msgstr "Masquer la légende"
+
+#: extension.js:1408
+msgid ""
+"Positions are measured with a finer sample around each event (every 2.2°). "
+"Data from Open-Meteo, updated every 3 hours. These are not official "
+"warnings."
+msgstr ""
+"Les positions sont mesurées avec un échantillon plus fin autour de chaque "
+"événement (tous les 2,2°). Données d’Open-Meteo, mises à jour toutes les 3 "
+"heures. Ce ne sont pas des alertes officielles."
+
+#: extension.js:1436
+msgid "Sun overhead now: {place}"
+msgstr "Soleil au zénith : {place}"
+
+#: extension.js:1439
+msgid "Clouds, rain and storms: Open-Meteo, at {time}"
+msgstr "Nuages, pluie et orages : Open-Meteo, à {time}"
+
+#: extension.js:1444
+msgid "Extreme events now: {summary}. Hover over the icons."
+msgstr "Événements extrêmes en cours : {summary}. Survolez les icônes."
+
+#: extension.js:1648
+msgid "Looking for today’s headline…"
+msgstr "Recherche du titre du jour…"
+
+#: extension.js:1658
+msgid "Checking {source}…"
+msgstr "Consultation de {source}…"
+
+#: extension.js:1696 extension.js:1821
+msgid "No connection"
+msgstr "Pas de connexion"
+
+#: extension.js:1696
+msgid "Sources limiting requests"
+msgstr "Sources limitant les requêtes"
+
+#: extension.js:1696
+msgid "Slow sources"
+msgstr "Sources lentes"
+
+#: extension.js:1697 extension.js:1824
+msgid "Sources unavailable"
+msgstr "Sources indisponibles"
+
+#: extension.js:1698
+msgid "{reason}. Headline saved at {time}."
+msgstr "{reason}. Titre enregistré à {time}."
+
+#: extension.js:1704
+msgid "Headline without a publication date"
+msgstr "Titre sans date de publication"
+
+#: extension.js:1708
+msgid "Main headline of the country"
+msgstr "Titre principal du pays"
+
+#: extension.js:1708
+msgid "Local press"
+msgstr "Presse locale"
+
+#: extension.js:1708
+msgid "Recent story"
+msgstr "Article récent"
+
+#: extension.js:1712
+msgid "Nothing in the last {hours} h. The most recent one is from {when}."
+msgstr "Rien depuis {hours} h. Le plus récent date du {when}."
+
+#: extension.js:1720
+msgid ""
+"Headline in {language}: your system has no font for this alphabet. Open the "
+"story to read it."
+msgstr ""
+"Titre en {language} : votre système n’a pas de police pour cet alphabet. "
+"Ouvrez l’article pour le lire."
+
+#: extension.js:1739
+msgid "Original ({language}): your system has no font for this alphabet."
+msgstr ""
+"Original ({language}) : votre système n’a pas de police pour cet alphabet."
+
+#: extension.js:1740
+msgid "Original ({language}), translated with AI: {title}"
+msgstr "Original ({language}), traduit par IA : {title}"
+
+#: extension.js:1740
+msgid "Original ({language}): {title}"
+msgstr "Original ({language}) : {title}"
+
+#: extension.js:1750
+msgid "{source} and {n} more outlet"
+msgid_plural "{source} and {n} more outlets"
+msgstr[0] "{source} et {n} autre média"
+msgstr[1] "{source} et {n} autres médias"
+
+#: extension.js:1754
+msgid "{n} sources compared ({slow} slow one not awaited)."
+msgid_plural "{n} sources compared ({slow} slow ones not awaited)."
+msgstr[0] "{n} sources comparées ({slow} lente non attendue)."
+msgstr[1] "{n} sources comparées ({slow} lentes non attendues)."
+
+#: extension.js:1756
+msgid "{n} sources compared."
+msgstr "{n} sources comparées."
+
+#: extension.js:1758
+msgid "{who}, via {via}."
+msgstr "{who}, via {via}."
+
+#: extension.js:1758
+msgid "Via {via}."
+msgstr "Via {via}."
+
+#: extension.js:1762
+msgid "Confirming with more sources…"
+msgstr "Confirmation avec d’autres sources…"
+
+#: extension.js:1762
+msgid "Checking for something newer…"
+msgstr "Recherche de nouveautés…"
+
+#: extension.js:1775
+msgid "Other headlines"
+msgstr "Autres titres"
+
+#: extension.js:1814
+msgid "No connection. Showing the last headline."
+msgstr "Pas de connexion. Affichage du dernier titre."
+
+#: extension.js:1815
+msgid "Sources limiting requests. Showing the last headline."
+msgstr "Sources limitant les requêtes. Affichage du dernier titre."
+
+#: extension.js:1816
+msgid "Slow sources. Showing the last headline."
+msgstr "Sources lentes. Affichage du dernier titre."
+
+#: extension.js:1817
+msgid "Could not update. Showing the last headline."
+msgstr "Impossible d’actualiser. Affichage du dernier titre."
+
+#: extension.js:1822
+msgid "Temporary limit of the sources"
+msgstr "Limite temporaire des sources"
+
+#: extension.js:1823
+msgid "Timed out"
+msgstr "Délai dépassé"
+
+#: extension.js:1825
+msgid "No headline found"
+msgstr "Aucun titre trouvé"
+
+#: extension.js:1826
+msgid "Error while checking"
+msgstr "Erreur lors de la consultation"
+
+#: extension.js:1827
+msgid "Try again."
+msgstr "Réessayez."
+
+#: extension.js:1828
+msgid "Try again with the ↻ button."
+msgstr "Réessayez avec le bouton ↻."
+
+#: extension.js:2090
+msgid "★ {country} added to favorites"
+msgstr "★ {country} ajouté aux favoris"
+
+#: extension.js:2090
+msgid "{country} removed from favorites"
+msgstr "{country} retiré des favoris"
+
+#: extension.js:2173
+msgid "Click to see the companies"
+msgstr "Cliquez pour voir les entreprises"
+
+#: extension.js:2475
+msgid "Headline not loaded yet"
+msgstr "Titre pas encore chargé"
+
+#: extension.js:2481
+msgid "Read"
+msgstr "Lire"
+
+#: extension.js:3380
+msgid "Refresh favorite headlines"
+msgstr "Actualiser les titres des favoris"
+
+#: extension.js:3384 prefs.js:242
+msgid "Center on my country"
+msgstr "Centrer sur mon pays"
+
+#: extension.js:3384
+msgid "Center the globe"
+msgstr "Centrer le globe"
+
+#: extension.js:3387
+msgid "Globo Vivo preferences"
+msgstr "Préférences de Globo Vivo"
+
+#: extension.js:3400
+msgid "Favorite headlines"
+msgstr "Titres des favoris"
+
+#: extension.js:3404
+msgid ""
+"Right-click a country on the globe,\n"
+"or the ☆ on its card, to follow it here."
+msgstr ""
+"Faites un clic droit sur un pays du globe,\n"
+"ou sur l’☆ de sa carte, pour le suivre ici."
+
+#: fontes.js:31
+msgid "Europe"
+msgstr "Europe"
+
+#: fontes.js:31
+msgid "North America"
+msgstr "Amérique du Nord"
+
+#: fontes.js:31
+msgid "Latin America"
+msgstr "Amérique latine"
+
+#: fontes.js:31
+msgid "Middle East"
+msgstr "Moyen-Orient"
+
+#: fontes.js:31
+msgid "Africa"
+msgstr "Afrique"
+
+#: fontes.js:31
+msgid "Asia"
+msgstr "Asie"
+
+#: fontes.js:31
+msgid "Oceania"
+msgstr "Océanie"
+
+#: fontes.js:90
+msgid "Quick"
+msgstr "Rapide"
+
+#: fontes.js:91
+msgid "Balanced"
+msgstr "Équilibrée"
+
+#: fontes.js:92
+msgid "Thorough"
+msgstr "Complète"
+
+#: globeMath.js:264
+msgid "Caribbean Sea"
+msgstr "Mer des Caraïbes"
+
+#: globeMath.js:265
+msgid "Gulf of Mexico"
+msgstr "Golfe du Mexique"
+
+#: globeMath.js:266
+msgid "Red Sea"
+msgstr "Mer Rouge"
+
+#: globeMath.js:267
+msgid "South China Sea"
+msgstr "Mer de Chine méridionale"
+
+#: globeMath.js:268
+msgid "Atlantic Ocean"
+msgstr "Océan Atlantique"
+
+#: globeMath.js:269 globeMath.js:270
+msgid "Indian Ocean"
+msgstr "Océan Indien"
+
+#: globeMath.js:271
+msgid "Pacific Ocean"
+msgstr "Océan Pacifique"
+
+#: prefs.js:138
+msgid "General"
+msgstr "Général"
+
+#: prefs.js:140
+msgid "You"
+msgstr "Vous"
+
+#: prefs.js:141
+msgid ""
+"Your language, country and time zone decide the headlines, the country "
+"names, the times shown and the weather units."
+msgstr ""
+"Votre langue, votre pays et votre fuseau horaire déterminent les titres, les"
+" noms des pays, les heures affichées et les unités météo."
+
+#: prefs.js:148 welcome.js:195
+msgid "Language"
+msgstr "Langue"
+
+#: prefs.js:149
+msgid "Interface, headlines, country names and AI context."
+msgstr "Interface, titres, noms des pays et contexte par IA."
+
+#: prefs.js:151
+msgid "Automatic (system: {language})"
+msgstr "Automatique (système : {language})"
+
+#: prefs.js:160 prefs.js:497
+msgid "Country"
+msgstr "Pays"
+
+#: prefs.js:161
+msgid "Used for local headlines, your time and the weather units."
+msgstr "Utilisé pour les titres locaux, votre heure et les unités météo."
+
+#: prefs.js:163
+msgid "Automatic ({country})"
+msgstr "Automatique ({country})"
+
+#: prefs.js:163
+msgid "Automatic (not detected)"
+msgstr "Automatique (non détecté)"
+
+#: prefs.js:171 welcome.js:223
+msgid "Time zone"
+msgstr "Fuseau horaire"
+
+#: prefs.js:185
+msgid "Automatic ({zone})"
+msgstr "Automatique ({zone})"
+
+#: prefs.js:188
+msgid ""
+"Automatic uses the system time zone ({zone}) when it is in your country."
+msgstr ""
+"Le mode automatique utilise le fuseau du système ({zone}) lorsqu’il est dans"
+" votre pays."
+
+#: prefs.js:206
+msgid "Imperial"
+msgstr "Impérial"
+
+#: prefs.js:206
+msgid "Metric"
+msgstr "Métrique"
+
+#: prefs.js:208 welcome.js:236
+msgid "Units"
+msgstr "Unités"
+
+#: prefs.js:209
+msgid "Temperature and wind speed in the weather."
+msgstr "Température et vitesse du vent dans la météo."
+
+#: prefs.js:211
+msgid "Automatic ({units})"
+msgstr "Automatique ({units})"
+
+#: prefs.js:211 welcome.js:238
+msgid "Metric (°C, km/h)"
+msgstr "Métrique (°C, km/h)"
+
+#: prefs.js:211 welcome.js:239
+msgid "Imperial (°F, mph)"
+msgstr "Impérial (°F, mph)"
+
+#: prefs.js:214
+msgid "Clock format"
+msgstr "Format de l’horloge"
+
+#: prefs.js:216
+msgid "12 or 24 hours, as set in GNOME Settings (Date & Time)."
+msgstr "12 ou 24 heures, selon les Paramètres de GNOME (Date et heure)."
+
+#: prefs.js:220
+msgid "Introduction"
+msgstr "Présentation"
+
+#: prefs.js:222
+msgid "Show the introduction again"
+msgstr "Afficher à nouveau la présentation"
+
+#: prefs.js:223
+msgid "Choose the language, country and time zone again, next to the globe."
+msgstr ""
+"Choisissez à nouveau la langue, le pays et le fuseau horaire, à côté du "
+"globe."
+
+#: prefs.js:224
+msgid "Show"
+msgstr "Afficher"
+
+#: prefs.js:236
+msgid "Globe"
+msgstr "Globe"
+
+#: prefs.js:238
+msgid "The Earth in real time"
+msgstr "La Terre en temps réel"
+
+#: prefs.js:239
+msgid ""
+"The lighting follows the real position of the Sun (an astronomical "
+"calculation, not a satellite image)."
+msgstr ""
+"L’éclairage suit la position réelle du Soleil (un calcul astronomique, pas "
+"une image satellite)."
+
+#: prefs.js:242
+msgid "Restore the initial view and zoom."
+msgstr "Rétablir la vue et le zoom initiaux."
+
+#: prefs.js:243
+msgid "Center"
+msgstr "Centrer"
+
+#: prefs.js:259
+msgid "World headlines next to the globe"
+msgstr "Titres du monde à côté du globe"
+
+#: prefs.js:260
+msgid ""
+"The 10 most important stories of the day, with the country of each one. "
+"Hidden on narrow screens."
+msgstr ""
+"Les 10 actualités les plus importantes du jour, avec le pays de chacune. "
+"Masqué sur les écrans étroits."
+
+#: prefs.js:263
+msgid "Perspective of the world headlines"
+msgstr "Perspective des titres du monde"
+
+#: prefs.js:264
+msgid ""
+"International: the stories featured by the most sources, from the most "
+"regions (BBC, Al Jazeera, DW, NPR, South China Morning Post, The Hindu, "
+"MercoPress and more). National: the World section of Google News for your "
+"country."
+msgstr ""
+"Internationale : les histoires mises en avant par le plus de sources, du "
+"plus de régions (BBC, Al Jazeera, DW, NPR, South China Morning Post, The "
+"Hindu, MercoPress et d’autres). Nationale : la rubrique International de "
+"Google Actualités de votre pays."
+
+#: prefs.js:266
+msgid "International (many sources)"
+msgstr "Internationale (plusieurs sources)"
+
+#: prefs.js:267
+msgid "National (Google News, {country})"
+msgstr "Nationale (Google Actualités, {country})"
+
+#: prefs.js:267
+msgid "National (Google News)"
+msgstr "Nationale (Google Actualités)"
+
+#: prefs.js:269
+msgid "Latitude and longitude lines"
+msgstr "Lignes de latitude et de longitude"
+
+#: prefs.js:269
+msgid "A discreet geographic grid over the planet."
+msgstr "Une grille géographique discrète sur la planète."
+
+#: prefs.js:270
+msgid "Weather on the globe"
+msgstr "Météo sur le globe"
+
+#: prefs.js:271
+msgid ""
+"Clouds, rain (teal), snow and storms (lightning) right now, from Open-Meteo,"
+" which combines the models of national weather services. Updated every 3 "
+"hours, only while the globe is visible. The country card shows the "
+"temperature and the forecast for the day."
+msgstr ""
+"Nuages, pluie (bleu-vert), neige et orages (éclairs) en ce moment, d’Open-"
+"Meteo, qui réunit les modèles des services météorologiques nationaux. Mis à "
+"jour toutes les 3 heures, seulement quand le globe est visible. La carte du "
+"pays affiche la température et la prévision du jour."
+
+#: prefs.js:272
+msgid "Extreme events"
+msgstr "Événements extrêmes"
+
+#: prefs.js:273
+msgid ""
+"Tropical cyclones (hurricanes, typhoons), severe storms, strong winds, "
+"blizzards, intense rain, extreme heat and cold, detected in the current "
+"Open-Meteo conditions, in the same request as the weather. Hover over an "
+"icon for details. These are not official warnings."
+msgstr ""
+"Cyclones tropicaux (ouragans, typhons), orages violents, tempêtes de vent, "
+"blizzards, pluie intense, chaleur et froid extrêmes, détectés dans les "
+"conditions actuelles d’Open-Meteo, dans la même requête que la météo. "
+"Survolez une icône pour les détails. Ce ne sont pas des alertes officielles."
+
+#: prefs.js:276
+msgid "Submarine internet cables"
+msgstr "Câbles sous-marins d’internet"
+
+#: prefs.js:277
+msgid ""
+"The routes of the cables that carry the internet between continents, from "
+"the TeleGeography Submarine Cable Map (downloaded once a month, about 750 "
+"KB). Click a cable to see the companies that own it, where it lands and "
+"since when it works."
+msgstr ""
+"Les tracés des câbles qui transportent internet entre les continents, "
+"d’après la Submarine Cable Map de TeleGeography (téléchargée une fois par "
+"mois, environ 750 Ko). Cliquez sur un câble pour voir les entreprises "
+"propriétaires, où il arrive et depuis quand il fonctionne."
+
+#: prefs.js:278
+msgid "Highlight the countries of the world headlines"
+msgstr "Mettre en évidence les pays des titres du monde"
+
+#: prefs.js:279
+msgid ""
+"A lighter tone, an amber outline and the top 10 position over the country. "
+"Hovering over a headline takes the globe there."
+msgstr ""
+"Un ton plus clair, un contour ambré et la position dans le top 10 sur le "
+"pays. Survoler un titre amène le globe jusqu’à lui."
+
+#: prefs.js:280
+msgid "Country names on the globe"
+msgstr "Noms des pays sur le globe"
+
+#: prefs.js:281
+msgid ""
+"Discreet labels, as in an atlas, on the countries where the name fits. The "
+"flag still appears on hover."
+msgstr ""
+"Des étiquettes discrètes, comme dans un atlas, sur les pays où le nom tient."
+" Le drapeau apparaît toujours au survol."
+
+#: prefs.js:282
+msgid "Favorite names on the globe"
+msgstr "Noms des favoris sur le globe"
+
+#: prefs.js:282
+msgid ""
+"Highlights your favorite countries with a golden outline and their name."
+msgstr "Met en évidence vos pays favoris avec un contour doré et leur nom."
+
+#: prefs.js:283
+msgid "Usage tip at the bottom"
+msgstr "Astuce d’utilisation en bas"
+
+#: prefs.js:283
+msgid "A short text explaining how to rotate, click and add favorites."
+msgstr ""
+"Un court texte expliquant comment tourner, cliquer et ajouter des favoris."
+
+#: prefs.js:284
+msgid "Show on every monitor"
+msgstr "Afficher sur tous les écrans"
+
+#: prefs.js:284
+msgid "By default, the globe is only on the primary monitor."
+msgstr "Par défaut, le globe n’apparaît que sur l’écran principal."
+
+#: prefs.js:286
+msgid "GNOME integration"
+msgstr "Intégration à GNOME"
+
+#: prefs.js:288
+msgid "Icon in the top bar"
+msgstr "Icône dans la barre supérieure"
+
+#: prefs.js:288
+msgid "Favorite headlines, centering the globe and preferences."
+msgstr "Titres des favoris, centrage du globe et préférences."
+
+#: prefs.js:290
+msgid "Light on resources"
+msgstr "Léger en ressources"
+
+#: prefs.js:291
+msgid ""
+"No constant animation: it redraws every minute and while you rotate the "
+"globe, in a simplified mode."
+msgstr ""
+"Pas d’animation permanente : il se redessine chaque minute et pendant que "
+"vous tournez le globe, en mode simplifié."
+
+#: prefs.js:296
+msgid "Compatibility"
+msgstr "Compatibilité"
+
+#: prefs.js:297
+msgid ""
+"Globo Vivo stays behind the windows. Icon extensions that cover the whole "
+"desktop (such as DING) can block clicks on the globe."
+msgstr ""
+"Globo Vivo reste derrière les fenêtres. Les extensions d’icônes qui couvrent"
+" tout le bureau (comme DING) peuvent bloquer les clics sur le globe."
+
+#: prefs.js:304
+msgid "News"
+msgstr "Actualités"
+
+#: prefs.js:306
+msgid "Headlines"
+msgstr "Titres"
+
+#: prefs.js:307
+msgid ""
+"News is checked when you click a country (and, if enabled, for your "
+"favorites). It is saved for use without a connection."
+msgstr ""
+"Les actualités sont consultées quand vous cliquez sur un pays (et, si "
+"activé, pour vos favoris). Elles sont enregistrées pour une utilisation hors"
+" ligne."
+
+#: prefs.js:310
+msgid "Story photos"
+msgstr "Photos des articles"
+
+#: prefs.js:311
+msgid ""
+"Shown when the source provides one. Downloaded only when you open a story, "
+"reduced and kept in a small cache."
+msgstr ""
+"Affichées quand la source en fournit une. Téléchargées seulement à "
+"l’ouverture de l’article, réduites et gardées dans un petit cache."
+
+#: prefs.js:312
+msgid "Translate headlines"
+msgstr "Traduire les titres"
+
+#: prefs.js:313
+msgid ""
+"When the main headline of a country is in another language, shows the "
+"translation and the original title."
+msgstr ""
+"Lorsque le titre principal d’un pays est dans une autre langue, affiche la "
+"traduction et le titre original."
+
+#: prefs.js:315
+msgid "Refresh every (minutes)"
+msgstr "Actualiser toutes les (minutes)"
+
+#: prefs.js:316
+msgid "How long a headline is considered current before checking again."
+msgstr ""
+"Durée pendant laquelle un titre est considéré comme actuel avant une "
+"nouvelle consultation."
+
+#: prefs.js:323
+msgid "Cache"
+msgstr "Cache"
+
+#: prefs.js:325
+msgid "Clear saved headlines and contexts"
+msgstr "Effacer les titres et contextes enregistrés"
+
+#: prefs.js:326
+msgid ""
+"Forces a new check in every country. AI contexts will be generated again "
+"when requested."
+msgstr ""
+"Force une nouvelle consultation dans tous les pays. Les contextes de l’IA "
+"seront générés à nouveau à la demande."
+
+#: prefs.js:327
+msgid "Clear"
+msgstr "Effacer"
+
+#: prefs.js:336
+msgid "Cleared"
+msgstr "Effacé"
+
+#: prefs.js:346
+msgid "AI context"
+msgstr "Contexte par IA"
+
+#: prefs.js:347
+msgid ""
+"The Context button, on the country card and in the world headlines, explains"
+" the background of a story using a Gemini Flash-Lite model, from Google. "
+"Only the headline (and other headlines on the same subject), their "
+"summaries, the country, the outlet and the date are sent, and only when you "
+"ask. Each context is saved for 24 hours: the same story is never requested "
+"twice."
+msgstr ""
+"Le bouton Contexte, sur la carte du pays et dans les titres du monde, "
+"explique le contexte d’un article avec un modèle Gemini Flash-Lite, de "
+"Google. Seuls le titre (et d’autres titres sur le même sujet), leurs "
+"résumés, le pays, le média et la date sont envoyés, et uniquement à votre "
+"demande. Chaque contexte est conservé 24 heures : le même article n’est "
+"jamais demandé deux fois."
+
+#: prefs.js:349
+msgid "Gemini API key"
+msgstr "Clé d’API Gemini"
+
+#: prefs.js:350 prefs.js:369 prefs.js:440
+msgid "No key saved"
+msgstr "Aucune clé enregistrée"
+
+#: prefs.js:350 prefs.js:369
+msgid "Without a key, the Context button explains how to enable it."
+msgstr "Sans clé, le bouton Contexte explique comment l’activer."
+
+#: prefs.js:353
+msgid "Verify"
+msgstr "Vérifier"
+
+#: prefs.js:355
+msgid "Delete the key"
+msgstr "Supprimer la clé"
+
+#: prefs.js:373
+msgid "Key saved (ends in {end})"
+msgstr "Clé enregistrée (se termine par {end})"
+
+#: prefs.js:374
+msgid "Stored in the GNOME keyring, encrypted with your session password."
+msgstr ""
+"Conservée dans le trousseau de GNOME, chiffrée avec le mot de passe de votre"
+" session."
+
+#: prefs.js:375
+msgid ""
+"The GNOME keyring is not available: the key was saved in the settings, "
+"without encryption."
+msgstr ""
+"Le trousseau de GNOME n’est pas disponible : la clé a été enregistrée dans "
+"les paramètres, sans chiffrement."
+
+#: prefs.js:387
+msgid "Key saved, but the format looks odd"
+msgstr "Clé enregistrée, mais le format semble inhabituel"
+
+#: prefs.js:388
+msgid "Google AI Studio keys usually start with \"AIza\". Use Verify to test it."
+msgstr ""
+"Les clés Google AI Studio commencent généralement par « AIza ». Utilisez "
+"Vérifier pour la tester."
+
+#: prefs.js:397
+msgid "Verifying…"
+msgstr "Vérification…"
+
+#: prefs.js:397
+msgid "Asking Gemini for a short answer (uses 1 request of the quota)."
+msgstr "Demande d’une réponse courte à Gemini (utilise 1 requête du quota)."
+
+#: prefs.js:406
+msgid "Create a key"
+msgstr "Créer une clé"
+
+#: prefs.js:407
+msgid ""
+"In Google AI Studio, with a Google account. There is a free tier, with usage"
+" limits."
+msgstr ""
+"Dans Google AI Studio, avec un compte Google. Il existe un niveau gratuit, "
+"avec des limites d’utilisation."
+
+#: prefs.js:415
+msgid "Model"
+msgstr "Modèle"
+
+#: prefs.js:416
+msgid "Automatic (recommended)"
+msgstr "Automatique (recommandé)"
+
+#: prefs.js:421
+msgid ""
+"In use: {model}. If a model is not available for your key, the next one is "
+"used."
+msgstr ""
+"Utilisé : {model}. Si un modèle n’est pas disponible pour votre clé, le "
+"suivant est utilisé."
+
+#: prefs.js:422
+msgid ""
+"Tries 3.5 Flash-Lite, then 3.1 Flash-Lite, 3.8 Flash and 2.5 Flash-Lite, and"
+" remembers the first one that answers."
+msgstr ""
+"Essaie 3.5 Flash-Lite, puis 3.1 Flash-Lite, 3.8 Flash et 2.5 Flash-Lite, et "
+"retient le premier qui répond."
+
+#: prefs.js:429
+msgid "Translate headlines with AI"
+msgstr "Traduire les titres avec l’IA"
+
+#: prefs.js:430
+msgid ""
+"Rewrites translated headlines the way a newsroom in your language would "
+"write them. One request for the top 10 and one for each country you open; "
+"each headline is translated only once."
+msgstr ""
+"Réécrit les titres traduits comme le ferait une rédaction dans votre langue."
+" Une requête pour le top 10 et une par pays ouvert ; chaque titre n’est "
+"traduit qu’une fois."
+
+#: prefs.js:431
+msgid "Google Search (paid)"
+msgstr "Recherche Google (payante)"
+
+#: prefs.js:432
+msgid ""
+"Off (default): the context relies on the headlines and summaries Globo Vivo "
+"already collected from several outlets, at no cost. On: Gemini also searches"
+" Google; on 3.x models this is billed separately and requires active "
+"billing. Without it, the extension notices the refusal and asks again "
+"without the search."
+msgstr ""
+"Désactivée (par défaut) : le contexte s’appuie sur les titres et résumés que"
+" Globo Vivo a déjà collectés auprès de plusieurs médias, sans frais. Activée"
+" : Gemini cherche aussi sur Google ; sur les modèles 3.x, c’est facturé à "
+"part et exige une facturation active. Sans elle, l’extension détecte le "
+"refus et redemande sans la recherche."
+
+#: prefs.js:462 prefs.js:480
+msgid "Could not verify"
+msgstr "Impossible de vérifier"
+
+#: prefs.js:462
+msgid "No answer from Google ({error})."
+msgstr "Pas de réponse de Google ({error})."
+
+#: prefs.js:467
+msgid "Working with {model} ({unavailable} not available for this key)."
+msgstr ""
+"Fonctionne avec {model} ({unavailable} n’est pas disponible pour cette clé)."
+
+#: prefs.js:468
+msgid "Working with {model}."
+msgstr "Fonctionne avec {model}."
+
+#: prefs.js:469
+msgid "Valid key"
+msgstr "Clé valide"
+
+#: prefs.js:477
+msgid "Valid key, but at the usage limit"
+msgstr "Clé valide, mais limite d’utilisation atteinte"
+
+#: prefs.js:477
+msgid "{model}: wait a few minutes before asking for contexts."
+msgstr "{model} : attendez quelques minutes avant de demander des contextes."
+
+#: prefs.js:479
+msgid "Key refused by Google"
+msgstr "Clé refusée par Google"
+
+#: prefs.js:479
+msgid ""
+"Check that you copied the whole key and that the Gemini API is enabled in "
+"the project."
+msgstr ""
+"Vérifiez que vous avez copié la clé entière et que l’API Gemini est activée "
+"dans le projet."
+
+#: prefs.js:480
+msgid "Google answered with code {status}. Try again later."
+msgstr "Google a répondu avec le code {status}. Réessayez plus tard."
+
+#: prefs.js:482
+msgid "No model available for this key"
+msgstr "Aucun modèle disponible pour cette clé"
+
+#: prefs.js:483
+msgid "Tested: {models}. Check the project in Google AI Studio."
+msgstr "Testés : {models}. Vérifiez le projet dans Google AI Studio."
+
+#: prefs.js:487
+msgid "Favorites"
+msgstr "Favoris"
+
+#: prefs.js:492
+msgid "Add a country"
+msgstr "Ajouter un pays"
+
+#: prefs.js:493
+msgid ""
+"Favorites stand out on the globe and have the headline of the day in the top"
+" bar menu. On the globe, right-click a country to add or remove it."
+msgstr ""
+"Les favoris ressortent sur le globe et ont le titre du jour dans le menu de "
+"la barre supérieure. Sur le globe, faites un clic droit sur un pays pour "
+"l’ajouter ou le retirer."
+
+#: prefs.js:513
+msgid "Fetch favorite headlines automatically"
+msgstr "Récupérer automatiquement les titres des favoris"
+
+#: prefs.js:514
+msgid ""
+"In the background, at the refresh interval. Paused on metered connections."
+msgstr ""
+"En arrière-plan, à l’intervalle d’actualisation. En pause sur les connexions"
+" limitées."
+
+#: prefs.js:516
+msgid "Your favorites"
+msgstr "Vos favoris"
+
+#: prefs.js:518
+msgid "Remove all"
+msgstr "Tout retirer"
+
+#: prefs.js:528
+msgid "No favorites yet"
+msgstr "Aucun favori pour l’instant"
+
+#: prefs.js:528
+msgid "Pick a country above or right-click it on the globe."
+msgstr ""
+"Choisissez un pays ci-dessus ou faites un clic droit dessus sur le globe."
+
+#: prefs.js:544
+msgid "Move up"
+msgstr "Monter"
+
+#: prefs.js:547
+msgid "Move down"
+msgstr "Descendre"
+
+#: prefs.js:550
+msgid "Remove"
+msgstr "Retirer"
+
+#: prefsFontes.js:17
+msgid "Used in the balanced and thorough analysis."
+msgstr "Utilisée dans l’analyse équilibrée et complète."
+
+#: prefsFontes.js:17
+msgid "Only in the thorough analysis."
+msgstr "Uniquement dans l’analyse complète."
+
+#: prefsFontes.js:26
+msgid "Google News edition (editorial selection of the country)."
+msgstr "Édition de Google Actualités (sélection éditoriale du pays)."
+
+#: prefsFontes.js:27
+msgid ""
+"The newsroom’s own RSS; if it fails, the same newsroom through Google "
+"search."
+msgstr ""
+"Le RSS de la rédaction ; en cas d’échec, la même rédaction via la recherche "
+"Google."
+
+#: prefsFontes.js:28
+msgid "Through Google News search (the newsroom’s site)."
+msgstr "Via la recherche Google Actualités (le site de la rédaction)."
+
+#: prefsFontes.js:33
+msgid "{n} min"
+msgstr "{n} min"
+
+#: prefsFontes.js:34
+msgid "{n} h"
+msgstr "{n} h"
+
+#: prefsFontes.js:36
+msgid "{n} day"
+msgid_plural "{n} days"
+msgstr[0] "{n} jour"
+msgstr[1] "{n} jours"
+
+#: prefsFontes.js:57
+msgid "cancelled"
+msgstr "annulé"
+
+#: prefsFontes.js:59
+msgid "invalid address"
+msgstr "adresse non valide"
+
+#: prefsFontes.js:65
+msgid "response too large"
+msgstr "réponse trop volumineuse"
+
+#: prefsFontes.js:78
+msgid "it answered, but it is not a news feed"
+msgstr "il a répondu, mais ce n’est pas un flux d’actualités"
+
+#: prefsFontes.js:80
+msgid "{n} story from the last 24 h, the newest {age} ago"
+msgid_plural "{n} stories from the last 24 h, the newest {age} ago"
+msgstr[0] "{n} article des dernières 24 h, le plus récent il y a {age}"
+msgstr[1] "{n} articles des dernières 24 h, le plus récent il y a {age}"
+
+#: prefsFontes.js:81
+msgid "{n} story, none from the last 24 h (the newest {age} ago)"
+msgid_plural "{n} stories, none from the last 24 h (the newest {age} ago)"
+msgstr[0] ""
+"{n} article, aucun des dernières 24 h (le plus récent il y a {age})"
+msgstr[1] ""
+"{n} articles, aucun des dernières 24 h (le plus récent il y a {age})"
+
+#: prefsFontes.js:82
+msgid "{n} story, none from the last 24 h"
+msgid_plural "{n} stories, none from the last 24 h"
+msgstr[0] "{n} article, aucun des dernières 24 h"
+msgstr[1] "{n} articles, aucun des dernières 24 h"
+
+#: prefsFontes.js:85
+msgid "failed: {error}"
+msgstr "échec : {error}"
+
+#: prefsFontes.js:95
+msgid "Sources"
+msgstr "Sources"
+
+#: prefsFontes.js:108
+msgid "How headlines are chosen"
+msgstr "Comment les titres sont choisis"
+
+#: prefsFontes.js:109
+msgid ""
+"Each story is grouped across the sources. The winner is the one featured by "
+"the most different outlets, from the most places, while fresh; sports, "
+"entertainment and service stories lose points. More sources make the choice "
+"more reliable, but checking takes a little longer."
+msgstr ""
+"Chaque histoire est regroupée entre les sources. L’emporte celle que mettent"
+" en avant le plus de médias différents, du plus d’endroits, tant qu’elle est"
+" récente ; le sport, le divertissement et les articles pratiques perdent des"
+" points. Plus de sources rendent le choix plus fiable, mais la consultation "
+"prend un peu plus de temps."
+
+#: prefsFontes.js:113
+msgid "Depth of the analysis"
+msgstr "Profondeur de l’analyse"
+
+#: prefsFontes.js:120
+msgid ""
+"World: {n} sources. Countries: only the main sources (Google editions and "
+"national press). The fastest and lightest."
+msgstr ""
+"Monde : {n} sources. Pays : seulement les sources principales (éditions "
+"Google et presse nationale). La plus rapide et la plus légère."
+
+#: prefsFontes.js:121
+msgid ""
+"World: {n} sources. Countries: the main ones and, when there is no "
+"consensus, Google, Bing and GDELT searches."
+msgstr ""
+"Monde : {n} sources. Pays : les principales et, sans consensus, des "
+"recherches Google, Bing et GDELT."
+
+#: prefsFontes.js:122
+msgid ""
+"World: {n} sources. Countries: every source, always, at the same time. The "
+"most reliable and the slowest."
+msgstr ""
+"Monde : {n} sources. Pays : toutes les sources, toujours, en même temps. La "
+"plus fiable et la plus lente."
+
+#: prefsFontes.js:135
+msgid "General searches"
+msgstr "Recherches générales"
+
+#: prefsFontes.js:135
+msgid "Used for the headline of each country."
+msgstr "Utilisées pour le titre de chaque pays."
+
+#: prefsFontes.js:137
+msgid "Google News"
+msgstr "Google Actualités"
+
+#: prefsFontes.js:137
+msgid "Always on: national editions, the National section and searches."
+msgstr ""
+"Toujours actif : éditions nationales, rubrique Nationale et recherches."
+
+#: prefsFontes.js:141 sources.js:348 sources.js:1171
+msgid "Bing News"
+msgstr "Bing Actualités"
+
+#: prefsFontes.js:141
+msgid "Search in the country’s own market and in your language."
+msgstr "Recherche sur le marché du pays et dans votre langue."
+
+#: prefsFontes.js:142
+msgid ""
+"Articles published by outlets based in the country. Useful for small "
+"countries."
+msgstr ""
+"Articles publiés par des médias basés dans le pays. Utile pour les petits "
+"pays."
+
+#: prefsFontes.js:152
+msgid ""
+"{n} sources in English, from {regions} regions. Sources from the same region"
+" count less and less (the 2nd one is worth 60% of the 1st): many sources "
+"from a single place do not decide the top 10."
+msgstr ""
+"{n} sources en anglais, de {regions} régions. Les sources d’une même région "
+"comptent de moins en moins (la 2ᵉ vaut 60 % de la 1ʳᵉ) : beaucoup de sources"
+" d’un seul endroit ne décident pas du top 10."
+
+#: prefsFontes.js:161
+msgid "{on} of {total} on"
+msgstr "{on} sur {total} activées"
+
+#: prefsFontes.js:179
+msgid "Press of each country"
+msgstr "Presse de chaque pays"
+
+#: prefsFontes.js:180
+msgid ""
+"The main outlets of {n} countries, checked together in a single Google News "
+"search. When several of them run the same story, it rises in the choice of "
+"the country’s headline."
+msgstr ""
+"Les principaux médias de {n} pays, consultés ensemble en une seule recherche"
+" Google Actualités. Quand plusieurs publient la même histoire, elle monte "
+"dans le choix du titre du pays."
+
+#: prefsFontes.js:194
+msgid "No outlet on"
+msgstr "Aucun média activé"
+
+#: prefsFontes.js:220
+msgid "Your sources"
+msgstr "Vos sources"
+
+#: prefsFontes.js:221
+msgid ""
+"Add the RSS or Atom feed of a newspaper you follow. For a country, it takes "
+"part in choosing that country’s headline; for the world, it votes in the top"
+" 10 (preferably a feed in English, the language used to compare the world "
+"headlines)."
+msgstr ""
+"Ajoutez le flux RSS ou Atom d’un journal que vous suivez. Pour un pays, il "
+"participe au choix du titre de ce pays ; pour le monde, il vote dans le top "
+"10 (de préférence un flux en anglais, la langue utilisée pour comparer les "
+"titres du monde)."
+
+#: prefsFontes.js:223
+msgid "Feed address (https://…)"
+msgstr "Adresse du flux (https://…)"
+
+#: prefsFontes.js:224
+msgid "Name (optional)"
+msgstr "Nom (facultatif)"
+
+#: prefsFontes.js:228
+msgid "For"
+msgstr "Pour"
+
+#: prefsFontes.js:233
+msgid "The feed is tested before it is added."
+msgstr "Le flux est testé avant d’être ajouté."
+
+#: prefsFontes.js:234
+msgid "Test and add"
+msgstr "Tester et ajouter"
+
+#: prefsFontes.js:252
+msgid "Remove this source"
+msgstr "Retirer cette source"
+
+#: prefsFontes.js:266
+msgid "Use a full address starting with https://"
+msgstr "Utilisez une adresse complète commençant par https://"
+
+#: prefsFontes.js:271
+msgid "This source is already on the list."
+msgstr "Cette source est déjà dans la liste."
+
+#: prefsFontes.js:275
+msgid "Testing the feed…"
+msgstr "Test du flux…"
+
+#: prefsFontes.js:280
+msgid "Not added: {reason}."
+msgstr "Non ajoutée : {reason}."
+
+#: prefsFontes.js:284
+msgid "Added: {result}."
+msgstr "Ajoutée : {result}."
+
+#: prefsFontes.js:296
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+#: prefsFontes.js:297
+msgid ""
+"Checks whether each source is answering, with news from today. In the "
+"extension, a source that fails 3 times in a row is paused for a few hours "
+"(newsrooms with RSS switch to Google search)."
+msgstr ""
+"Vérifie si chaque source répond, avec des actualités du jour. Dans "
+"l’extension, une source qui échoue 3 fois de suite est mise en pause "
+"quelques heures (les rédactions avec RSS passent à la recherche Google)."
+
+#: prefsFontes.js:299
+msgid "Test the sources"
+msgstr "Tester les sources"
+
+#: prefsFontes.js:299
+msgid ""
+"World headlines that are on, the press of your favorites and your sources."
+msgstr "Titres du monde activés, presse de vos favoris et vos sources."
+
+#: prefsFontes.js:301
+msgid "Test now"
+msgstr "Tester maintenant"
+
+#: prefsFontes.js:317
+msgid "own RSS {direct}; through Google search: {alt}"
+msgstr "RSS propre {direct} ; via la recherche Google : {alt}"
+
+#: prefsFontes.js:325
+msgid "Press: {country}"
+msgstr "Presse : {country}"
+
+#: prefsFontes.js:331
+msgid "Testing {n} source…"
+msgid_plural "Testing {n} sources…"
+msgstr[0] "Test de {n} source…"
+msgstr[1] "Test de {n} sources…"
+
+#: prefsFontes.js:341
+msgid "Using the fallback: {result}."
+msgstr "Solution de repli : {result}."
+
+#: prefsFontes.js:341 prefsFontes.js:344
+msgid "Answered: {result}."
+msgstr "A répondu : {result}."
+
+#: prefsFontes.js:341 prefsFontes.js:344
+msgid "Problem: {result}."
+msgstr "Problème : {result}."
+
+#: prefsFontes.js:346
+msgid "{n} source tested…"
+msgid_plural "{n} sources tested…"
+msgstr[0] "{n} source testée…"
+msgstr[1] "{n} sources testées…"
+
+#: prefsFontes.js:353
+msgid "Test again"
+msgstr "Tester à nouveau"
+
+#: prefsFontes.js:355
+msgid "{ok} of {total} sources answering"
+msgstr "{ok} sources sur {total} répondent"
+
+#: prefsFontes.js:356
+msgid "{n} source answering"
+msgid_plural "All {n} sources answering"
+msgstr[0] "{n} source répond"
+msgstr[1] "Les {n} sources répondent"
+
+#: prefsFontes.js:358
+msgid "Through the fallback (Google search): {sources}."
+msgstr "Via la solution de repli (recherche Google) : {sources}."
+
+#: prefsFontes.js:359
+msgid "With problems: {sources}."
+msgstr "Avec des problèmes : {sources}."
+
+#: prefsFontes.js:359
+msgid "No problems found."
+msgstr "Aucun problème trouvé."
+
+#: sources.js:293
+msgid "Google News ({country} edition)"
+msgstr "Google Actualités (édition {country})"
+
+#: sources.js:294
+msgid "Google News (National, {country})"
+msgstr "Google Actualités (Nationale, {country})"
+
+#: sources.js:324
+msgid "press of {n} outlets"
+msgstr "presse de {n} médias"
+
+#: sources.js:324
+msgid "national press"
+msgstr "presse nationale"
+
+#: sources.js:333
+msgid "Google News (search)"
+msgstr "Google Actualités (recherche)"
+
+#: sources.js:339
+msgid "Google News (local press)"
+msgstr "Google Actualités (presse locale)"
+
+#: sources.js:343
+msgid "Bing News (local press)"
+msgstr "Bing Actualités (presse locale)"
+
+#: sources.js:351
+msgid "GDELT (press in the country)"
+msgstr "GDELT (presse du pays)"
+
+#: sources.js:355
+msgid "Google News (search in English)"
+msgstr "Google Actualités (recherche en anglais)"
+
+#: sources.js:358
+msgid "Google News (last 7 days)"
+msgstr "Google Actualités (7 derniers jours)"
+
+#: sources.js:492
+msgid "The sources took too long to answer. Try again."
+msgstr "Les sources ont mis trop de temps à répondre. Réessayez."
+
+#: sources.js:493
+msgid "The sources are limiting requests for now. Try again in a few minutes."
+msgstr ""
+"Les sources limitent les requêtes pour le moment. Réessayez dans quelques "
+"minutes."
+
+#: sources.js:494
+msgid "The news sources are not responding properly right now."
+msgstr ""
+"Les sources d’actualités ne répondent pas correctement pour le moment."
+
+#: sources.js:495
+msgid "No news from the last 7 days was found for this country."
+msgstr "Aucune actualité des 7 derniers jours n’a été trouvée pour ce pays."
+
+#: sources.js:819
+msgid "{n} source"
+msgid_plural "{n} sources"
+msgstr[0] "{n} source"
+msgstr[1] "{n} sources"
+
+#: sources.js:847
+msgid "confirming with {n} source"
+msgid_plural "confirming with {n} sources"
+msgstr[0] "confirmation avec {n} source"
+msgstr[1] "confirmation avec {n} sources"
+
+#: sources.js:1166 sources.js:1168
+msgid "Google News (World)"
+msgstr "Google Actualités (Monde)"
+
+#: sources.js:1169
+msgid "Google News (World, in English)"
+msgstr "Google Actualités (Monde, en anglais)"
+
+#: sources.js:1431
+msgid "{n} international sources"
+msgstr "{n} sources internationales"
+
+#: sources.js:1473
+msgid "several sources"
+msgstr "plusieurs sources"
+
+#: timezones.js:61
+msgid "Washington"
+msgstr "Washington"
+
+#: timezones.js:61
+msgid "Brasília"
+msgstr "Brasilia"
+
+#: timezones.js:61
+msgid "Moscow"
+msgstr "Moscou"
+
+#: timezones.js:61
+msgid "Ottawa"
+msgstr "Ottawa"
+
+#: timezones.js:61
+msgid "Canberra"
+msgstr "Canberra"
+
+#: timezones.js:62
+msgid "Mexico City"
+msgstr "Mexico"
+
+#: timezones.js:62
+msgid "Jakarta"
+msgstr "Jakarta"
+
+#: timezones.js:62
+msgid "Astana"
+msgstr "Astana"
+
+#: timezones.js:62
+msgid "Kinshasa"
+msgstr "Kinshasa"
+
+#: timezones.js:62
+msgid "Ulaanbaatar"
+msgstr "Oulan-Bator"
+
+#: timezones.js:63
+msgid "Santiago"
+msgstr "Santiago"
+
+#: timezones.js:63
+msgid "Quito"
+msgstr "Quito"
+
+#: timezones.js:63
+msgid "Lisbon"
+msgstr "Lisbonne"
+
+#: timezones.js:63
+msgid "Madrid"
+msgstr "Madrid"
+
+#: timezones.js:63
+msgid "Paris"
+msgstr "Paris"
+
+#: timezones.js:63
+msgid "Tarawa"
+msgstr "Tarawa"
+
+#: timezones.js:64
+msgid "Palikir"
+msgstr "Palikir"
+
+#: timezones.js:64
+msgid "Wellington"
+msgstr "Wellington"
+
+#: timezones.js:64
+msgid "Nuuk"
+msgstr "Nuuk"
+
+#: timezones.js:136
+msgid "{m} min"
+msgstr "{m} min"
+
+#: timezones.js:137
+msgid "{h} h {m}"
+msgstr "{h} h {m}"
+
+#: timezones.js:137
+msgid "{h} h"
+msgstr "{h} h"
+
+#: timezones.js:143
+msgid "same time as you"
+msgstr "même heure que vous"
+
+#: timezones.js:144
+msgid "{difference} ahead of you"
+msgstr "{difference} d’avance sur vous"
+
+#: timezones.js:144
+msgid "{difference} behind you"
+msgstr "{difference} de retard sur vous"
+
+#: timezones.js:155
+msgid "tomorrow"
+msgstr "demain"
+
+#: timezones.js:156
+msgid "yesterday"
+msgstr "hier"
+
+#: timezones.js:164
+msgid "Your time: {time}."
+msgstr "Votre heure : {time}."
+
+#: timezones.js:167
+msgid "In {city} it is {time} ({day}), {difference}."
+msgstr "À {city}, il est {time} ({day}), {difference}."
+
+#: timezones.js:167
+msgid "In {city} it is {time}, {difference}."
+msgstr "À {city}, il est {time}, {difference}."
+
+#: timezones.js:168
+msgid "It is {time} there ({day}), {difference}."
+msgstr "Là-bas, il est {time} ({day}), {difference}."
+
+#: timezones.js:168
+msgid "It is {time} there, {difference}."
+msgstr "Là-bas, il est {time}, {difference}."
+
+#: welcome.js:173
+msgid "Step {n} of {total}"
+msgstr "Étape {n} sur {total}"
+
+#: welcome.js:192
+msgid "Welcome to Globo Vivo"
+msgstr "Bienvenue dans Globo Vivo"
+
+#: welcome.js:193
+msgid ""
+"A live globe on your desktop: day and night, the weather and the main "
+"headline of every country."
+msgstr ""
+"Un globe vivant sur votre bureau : le jour et la nuit, la météo et le titre "
+"principal de chaque pays."
+
+#: welcome.js:195
+msgid ""
+"Used for the interface, the headlines, the country names and the AI context."
+msgstr ""
+"Utilisée pour l’interface, les titres, les noms des pays et le contexte par "
+"IA."
+
+#: welcome.js:203 welcome.js:248
+msgid "Continue"
+msgstr "Continuer"
+
+#: welcome.js:208
+msgid "Where are you?"
+msgstr "Où êtes-vous ?"
+
+#: welcome.js:209
+msgid ""
+"Your country is used for local headlines, your time and the weather units. "
+"To change it, click it on the globe."
+msgstr ""
+"Votre pays sert aux titres locaux, à votre heure et aux unités météo. Pour "
+"le changer, cliquez dessus sur le globe."
+
+#: welcome.js:213
+msgid "Click your country on the globe."
+msgstr "Cliquez sur votre pays sur le globe."
+
+#: welcome.js:223
+msgid "Your country has more than one. Pick the time you live by."
+msgstr "Votre pays en a plusieurs. Choisissez l’heure à laquelle vous vivez."
+
+#: welcome.js:253
+msgid "All set"
+msgstr "Tout est prêt"
+
+#: welcome.js:255
+msgid ""
+"Click a country to read its main headline. Right-click to add it to your "
+"favorites."
+msgstr ""
+"Cliquez sur un pays pour lire son titre principal. Un clic droit l’ajoute à "
+"vos favoris."
+
+#: welcome.js:256
+msgid ""
+"The top 10 stories of the world are next to the globe. Hover over one to see"
+" where it happened."
+msgstr ""
+"Les 10 principales actualités du monde sont à côté du globe. Survolez-en une"
+" pour voir où elle s’est passée."
+
+#: welcome.js:257
+msgid ""
+"Context explains a story with AI. It needs a free Gemini key, added in the "
+"preferences."
+msgstr ""
+"Contexte explique un article avec l’IA. Il faut une clé Gemini gratuite, "
+"ajoutée dans les préférences."
+
+#: welcome.js:258
+msgid ""
+"You can change the language, country and sources at any time in the "
+"preferences."
+msgstr ""
+"Vous pouvez changer la langue, le pays et les sources à tout moment dans les"
+" préférences."
+
+#: welcome.js:263
+msgid "Preferences"
+msgstr "Préférences"
+
+#: welcome.js:264
+msgid "Start"
+msgstr "Commencer"
+
+msgid "Arctic Ocean"
+msgstr "Océan Arctique"
+
+msgid "Remove from favorites"
+msgstr "Retirer des favoris"
+
+msgid "Could not delete the key"
+msgstr "Impossible de supprimer la clé"
